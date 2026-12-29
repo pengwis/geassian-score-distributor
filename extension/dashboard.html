@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Code Gauss</title>
+<meta name="viewport" content="width=device-width"><link rel="stylesheet" href="style.css"><meta name="description" content="Unofficial MyAnimeList companion"><link rel="icon" href="icons/48.png">
+<body>
+<header><div><h1>Code Gauss</h1><small class="muted">Normalisation of the Rebellion</small></div><p id="status" class="muted" role="status"></p><button id="sync">Sync now</button></header>
+<main>
+<p id="error" class="error" role="alert" hidden></p>
+
+<section id="setup" hidden>
+  <h2 id="setupTitle">Connect to MyAnimeList</h2>
+  <p>MyAnimeList needs a free Client ID for apps like this one. You make your own once, and it stays in this browser.</p>
+  <ol>
+    <li>Open <a href="https://myanimelist.net/apiconfig" target="_blank" rel="noreferrer">MyAnimeList's API page</a> while signed in and choose <b>Create ID</b>.</li>
+    <li>Set <b>App Type</b> to <b>other</b>. For <b>App Redirect URL</b>, paste exactly this:
+      <div class="row"><code id="redirect"></code><button id="copy">Copy</button></div></li>
+    <li>Fill in the rest however you like (your profile link works as the homepage), then submit.</li>
+    <li>Paste the <b>Client ID</b> here:
+      <form id="connect"><label class="check"><input id="agree" type="checkbox" required><span>I have read and agree to the <a href="privacy.html" target="_blank">privacy policy</a></span></label><div class="row"><input id="clientId" required autocomplete="off" spellcheck="false" aria-label="Client ID"><button class="primary">Connect</button></div></form></li>
+  </ol>
+</section>
+
+<section id="rateBox" hidden><h2>Finished, not rated yet</h2>
+  <p class="muted">Give it a rough score on your curve. You can fine-tune it against five other shows next.</p><ul id="queue" class="plain"></ul></section>
+
+<div id="app" hidden>
+<section id="placeBox" hidden><h2 id="placeTitle"></h2><p class="muted" id="placeNote"></p><div id="place"></div></section>
+<section id="tenBox" hidden><h2>How do you use 10?</h2>
+  <p class="muted">Some people keep 10 for joke or meme picks. You can change this later.</p>
+  <div class="row"><button id="tenReal" class="primary">10 is my best score</button><button id="tenJoke">10 is for joke picks</button></div></section>
+<section id="jokeBox" hidden><h2>Which of your 10s are jokes?</h2>
+  <p class="muted">Jokes keep their 10 and stay out of the curve. Real favourites join the top of your 1–9 ranking. Click or drag to move a show.</p><div id="jokes"></div></section>
+<section class="hero">
+  <div class="chartBox">
+    <div class="legend"><span><i class="k now"></i>On MAL now</span><span><i class="k after"></i>After</span></div>
+    <div id="chart"></div>
+  </div>
+  <div class="controls">
+    <p id="summary" class="summary"></p>
+    <label>Centre <output id="meanOut"></output><input id="mean" type="range" min="4" max="7" step="0.1"></label>
+    <label>Spread <output id="sdOut"></output><input id="sd" type="range" min="0.8" max="2.5" step="0.1"></label>
+    <div class="row"><button id="balanced">Balanced</button><button id="gentle">Gentler</button></div>
+    <button id="apply" class="primary big"></button>
+    <button id="stop" hidden>Stop</button>
+    <p id="undecided" class="muted" hidden></p>
+    <label class="check"><input id="jokeMode" type="checkbox"><span>Keep 10 for joke shows</span></label>
+    <label class="check"><input id="auto" type="checkbox"><span>Keep my list on this curve automatically<small id="autoNote"></small></span></label>
+  </div>
+</section>
+
+<section id="sortBox" hidden><div id="sort"></div></section>
+<button id="openSort" hidden></button>
+
+<section><div class="row spread"><h2>Your shows</h2>
+  <div class="row"><input id="find" type="search" placeholder="Find a show" aria-label="Find a show">
+  <label class="check"><input id="onlyChanging" type="checkbox"><span>Only changing</span></label></div></div>
+  <table><thead><tr><th>Show</th><th>Your score</th><th>On MAL now</th><th>After</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+  <button id="more" hidden>Show more</button></section>
+
+<section><h2>Backup and undo</h2>
+  <p class="muted">Your own scores are kept separately and never overwritten, but they live only in this browser. Removing the extension deletes them, so keep a backup.</p>
+  <div class="row"><button id="export">Download backup</button><button id="import">Load backup</button><input id="file" type="file" accept=".json" hidden>
+  <button id="restore">Put my own scores back on MAL</button><button id="disconnect">Disconnect</button></div></section>
+</div>
+<footer class="muted">Unofficial. Not affiliated with or endorsed by MyAnimeList. List data comes from the MyAnimeList API. <a href="privacy.html">Privacy policy</a></footer>
+</main>
+<dialog id="progress" aria-labelledby="pTitle">
+  <h2 id="pTitle"></h2>
+  <progress id="pBar"></progress>
+  <p id="pCount" class="pCount" role="status"></p>
+  <p id="pNow" class="muted pNow"></p>
+  <p id="pNote"></p>
+  <div class="row"><button id="pStop">Stop</button><button id="pHide">Hide this window</button><button id="pDone" class="primary">Done</button></div>
+</dialog>
+<script type="module" src="dashboard.js"></script></body></html>

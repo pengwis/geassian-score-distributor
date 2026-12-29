@@ -1,0 +1,4 @@
+*.zip
+code-gauss-backup-*.json
+.DS_Store
+Thumbs.db
