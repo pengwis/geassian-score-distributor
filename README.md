@@ -34,12 +34,12 @@ It changes the scores on your own list. It doesn't change the community scores s
 
 ## Install
 
-**[Download the latest release](https://github.com/Pengu4/code-gauss/releases/latest)**
+**[Download the latest release](https://github.com/pengwis/code-gauss/releases/latest)**
 
 Tested in Chrome. Edge and Opera are built on the same base but haven't been tested yet.
 
 1. Read the [privacy policy](PRIVACY.md).
-2. Download `code-gauss.zip` from the [latest release](https://github.com/Pengu4/code-gauss/releases/latest) and unzip it somewhere permanent.
+2. Download `code-gauss.zip` from the [latest release](https://github.com/pengwis/code-gauss/releases/latest) and unzip it somewhere permanent.
 3. Open `chrome://extensions` and turn on **Developer mode**.
 4. Choose **Load unpacked** and pick the `code-gauss` folder.
 5. Follow the steps on the dashboard. You'll make a free MyAnimeList Client ID, which takes a few
