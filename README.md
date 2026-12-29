@@ -7,6 +7,10 @@ anime ratings into a normal distribution, or bell curve, and keeps them there as
 
 > Unofficial. Not affiliated with or endorsed by MyAnimeList. List data comes from the MyAnimeList API.
 
+**[Watch the demo on YouTube](https://www.youtube.com/watch?v=NSPvSclG7KI)** (14 minutes, with chapters)
+
+[![I Made an Extension That Fixes Your MyAnimeList Scores](https://img.youtube.com/vi/NSPvSclG7KI/maxresdefault.jpg)](https://www.youtube.com/watch?v=NSPvSclG7KI)
+
 ![The dashboard, with scores before and after](docs/dashboard.png)
 
 ## What it does
