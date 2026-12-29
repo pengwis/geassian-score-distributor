@@ -196,7 +196,7 @@ async function autoApply() {
   const n = changes(lib, lib.applied).length;
   if (!n) { lib.needsReview = false; return; }
   if (n > autoCap()) {
-    if (!lib.needsReview) notify("Check before updating", `${n} scores would change at once. Open Code Gauss to review them.`);
+    if (!lib.needsReview) notify("Check before updating", `${n} scores would change at once. Open Geassian Score Distributor to review them.`);
     lib.needsReview = true;
     return;
   }
@@ -215,12 +215,12 @@ async function sync() {
   await save();
   if (r.newlyUnrated.length) {
     const t = r.newlyUnrated;
-    if (t.length === 1) notify(`You finished ${t[0]}`, "Open Code Gauss to rate it and find its place.");
-    else notify(`You finished ${t.length} shows`, "Open Code Gauss to rate them and find their places.");
+    if (t.length === 1) notify(`You finished ${t[0]}`, "Open Geassian Score Distributor to rate it and find its place.");
+    else notify(`You finished ${t.length} shows`, "Open Geassian Score Distributor to rate them and find their places.");
   }
   if (r.toPlace.length) {
     notify(r.toPlace.length === 1 ? `Where does ${r.toPlace[0]} belong?` : `${r.toPlace.length} shows need a place`,
-      `Open Code Gauss to compare ${r.toPlace.length === 1 ? "it" : "each one"} with five others. Your list updates after that.`);
+      `Open Geassian Score Distributor to compare ${r.toPlace.length === 1 ? "it" : "each one"} with five others. Your list updates after that.`);
   }
   await autoApply();
 }
@@ -319,7 +319,7 @@ const handlers = {
     if (backup?.user !== S.user) throw new Error("That backup belongs to a different MyAnimeList account.");
     let loaded = null;
     try { loaded = migrate(backup.lib); } catch { /* reported below */ }
-    if (!validLib(loaded)) throw new Error("That file isn't a Code Gauss backup.");
+    if (!validLib(loaded)) throw new Error("That file isn't a Geassian Score Distributor backup.");
     lib = Object.assign(newLib(), loaded, { adopt: true });
     await save();
     await exclusive(sync);

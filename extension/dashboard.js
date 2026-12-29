@@ -288,7 +288,7 @@ function rows(lib, t) {
 
 function backup() {
   const blob = new Blob([JSON.stringify({ user: s.user, saved: new Date().toISOString(), lib: s.lib }, null, 1)], { type: "application/json" });
-  const a = el("a", { href: URL.createObjectURL(blob), download: `code-gauss-backup-${new Date().toISOString().slice(0, 10)}.json` });
+  const a = el("a", { href: URL.createObjectURL(blob), download: `geassian-score-distributor-backup-${new Date().toISOString().slice(0, 10)}.json` });
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }

@@ -1,6 +1,6 @@
-# Code Gauss
+# Geassian Score Distributor
 
-**Normalise your MyAnimeList (MAL) scores.** Code Gauss is a free browser extension that re-ranks your own
+**Normalise your MyAnimeList (MAL) scores.** Geassian Score Distributor is a free browser extension that re-ranks your own
 anime ratings into a normal distribution, or bell curve, and keeps them there as you finish new shows.
 
 *Normalisation of the Rebellion.*
@@ -34,14 +34,14 @@ It changes the scores on your own list. It doesn't change the community scores s
 
 ## Install
 
-**[Download the latest release](https://github.com/pengwis/code-gauss/releases/latest)**
+**[Download the latest release](https://github.com/pengwis/geassian-score-distributor/releases/latest)**
 
 Tested in Chrome. Edge and Opera are built on the same base but haven't been tested yet.
 
 1. Read the [privacy policy](PRIVACY.md).
-2. Download `code-gauss.zip` from the [latest release](https://github.com/pengwis/code-gauss/releases/latest) and unzip it somewhere permanent.
+2. Download `geassian-score-distributor.zip` from the [latest release](https://github.com/pengwis/geassian-score-distributor/releases/latest) and unzip it somewhere permanent.
 3. Open `chrome://extensions` and turn on **Developer mode**.
-4. Choose **Load unpacked** and pick the `code-gauss` folder.
+4. Choose **Load unpacked** and pick the `geassian-score-distributor` folder.
 5. Follow the steps on the dashboard. You'll make a free MyAnimeList Client ID, which takes a few
    minutes. Use your own and don't share it, as MyAnimeList's API agreement doesn't allow that.
 

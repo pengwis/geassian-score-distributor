@@ -1,14 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "Code Gauss: Anime Score Distribution",
-  "version": "2.3.0",
+  "name": "Geassian Score Distributor",
+  "version": "2.3.1",
   "description": "Unofficial. Sorts your anime scores into a bell curve and keeps them there. Works with MyAnimeList.",
   "minimum_chrome_version": "116",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6jz1NzXvj+fajDyUjBeFed8HxSj0gYMlBmEZEZPOmO40WAf5y0W/7SIMSRGkAz8HH3XWo6qd5+fxvOtEr7pYu/r3wHTygzeyeBZC+PQUUKcGwzVjeVxvlpCbBAt+gONGXs3qBtu++JmVhYucfgq/QCreLpoufqHMElEpfSd5dTXt2tZ7YrMsmHsoKq93afdpWbUDJRIeklwL3GfgbEzrU+xacA+BO1TNdSEzkShiEddgxeFJuraAJXyQgMtYNfQNYwGnhFXGCygWrIDzeK0+rFreAyZdc+GVweLAkqH5T3CfGcrssImIMZkSzf4KOVa/L8jpV4ZGITqriyB/KAMZJwIDAQAB",
   "permissions": ["identity", "storage", "unlimitedStorage", "alarms", "notifications", "webRequest"],
   "host_permissions": ["https://myanimelist.net/*", "https://api.myanimelist.net/*"],
   "background": { "service_worker": "background.js", "type": "module" },
-  "action": { "default_popup": "popup.html", "default_title": "Code Gauss" },
+  "action": { "default_popup": "popup.html", "default_title": "Geassian Score Distributor" },
   "options_page": "dashboard.html",
   "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
 }
